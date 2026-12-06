@@ -1,0 +1,2 @@
+saxson.Ruby - SAX-like, streaming, event-driven JSON parser, for Ruby
+Copyright (c) Matthew Wilson, 2026
